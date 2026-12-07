@@ -1,1 +1,1 @@
-export function parse(input) { return input.trim(); }
+export function parse(input) { return input.trim().toLowerCase(); }
